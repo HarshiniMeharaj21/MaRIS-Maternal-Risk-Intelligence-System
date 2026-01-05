@@ -1,0 +1,7 @@
+{
+  "name": "MaRIS+ Maternal Risk Intelligence System",
+  "description": "An AI-assisted public health platform for predicting maternal risk and orchestrating referrals in low-resource settings.",
+  "requestFramePermissions": [
+    "camera"
+  ]
+}
